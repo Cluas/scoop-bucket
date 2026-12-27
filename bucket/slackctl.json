@@ -1,19 +1,19 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cluas/slackctl/releases/download/v0.5.0/slackctl_windows_amd64.zip",
+            "url": "https://github.com/cluas/slackctl/releases/download/v0.6.0/slackctl_windows_amd64.zip",
             "bin": [
                 "slackctl.exe"
             ],
-            "hash": "c2137da3e2e0c2dae871b0d514641978b01020d7f183e56e571a3f046c16a101"
+            "hash": "897ab0af8ca07bc7c424f55cbe68af6bbadf9cfcd422427a47637e38ad57e6f8"
         },
         "arm64": {
-            "url": "https://github.com/cluas/slackctl/releases/download/v0.5.0/slackctl_windows_arm64.zip",
+            "url": "https://github.com/cluas/slackctl/releases/download/v0.6.0/slackctl_windows_arm64.zip",
             "bin": [
                 "slackctl.exe"
             ],
-            "hash": "6371490143a8b88b0348d5373008940f058c0c213655c3ab066451eae95fbdd4"
+            "hash": "5bf6d51365be1aa7d9fdabbc518a38d28901d3fc744b8ccf7dff7c64edb20a40"
         }
     },
     "homepage": "https://github.com/cluas/slackctl",
